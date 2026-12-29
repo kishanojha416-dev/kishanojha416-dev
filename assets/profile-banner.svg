@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="242" viewBox="0 0 920 242" role="img" aria-labelledby="title desc">
+<title id="title">Kishan Kumar Ojha — hardware meets software</title>
+<desc id="desc">Dark circuit-board banner with animated signal flowing through a microcontroller.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c22"/><stop offset="1" stop-color="#0a1118"/></linearGradient>
+  <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173a39"/><stop offset="1" stop-color="#0e252c"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#85c9c3" stroke-opacity=".055"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="918" height="240" rx="15"/></clipPath>
+</defs>
+<rect x="1" y="1" width="918" height="240" rx="15" fill="url(#bg)" stroke="#31504e"/>
+<g clip-path="url(#clip)">
+<rect width="920" height="242" fill="url(#grid)"/>
+<circle cx="810" cy="115" r="145" fill="#0f6d61" opacity=".09"/>
+<g fill="none" stroke="#3b7775" stroke-width="1.4" opacity=".55">
+ <path d="M920 28H850L822 56H764V78M920 62H866L835 93H815M920 102H838M920 157H865L828 120H815M920 208H868L827 167H771V153"/>
+ <path d="M552 35H590L624 69H681M550 72H590L611 93H682M550 172H601L641 132H682M566 218H612L657 173H720V153"/>
+ <path d="M746 78V25H787M720 78V54H696M746 153V202H788"/>
+</g>
+<g fill="#55e4c5" opacity=".9">
+ <circle cx="550" cy="72" r="3"/><circle cx="550" cy="172" r="3"/><circle cx="552" cy="35" r="3"/><circle cx="566" cy="218" r="3"/><circle cx="787" cy="25" r="3"/><circle cx="788" cy="202" r="3"/>
+</g>
+<path d="M550 172H601L641 132H682" stroke="#70f1d6" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="14 210"><animate attributeName="stroke-dashoffset" values="0;-224" dur="3s" repeatCount="indefinite"/></path>
+<path d="M815 93H835L866 62H920" stroke="#70f1d6" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="14 170"><animate attributeName="stroke-dashoffset" values="0;-184" dur="2.8s" repeatCount="indefinite"/></path>
+<g stroke="#6aaea4" stroke-width="3" stroke-linecap="round">
+<path d="M682 88h-10m10 14h-10m10 14h-10m10 14h-10m10 14h-10M815 88h10m-10 14h10m-10 14h10m-10 14h10m-10 14h10"/>
+<path d="M711 78V68m15 10V68m15 10V68m15 10V68m15 10V68m15 10V68M711 153v10m15-10v10m15-10v10m15-10v10m15-10v10m15-10v10"/>
+</g>
+<rect x="682" y="78" width="133" height="75" rx="8" fill="url(#chip)" stroke="#6fc9b5" stroke-width="1.5"/>
+<rect x="697" y="90" width="103" height="51" rx="5" fill="#102126" stroke="#315a55"/>
+<path d="M709 119h13l6-12 9 23 8-14h12l7-8 7 11h17" fill="none" stroke="#72f5d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="793" cy="96" r="3" fill="#72f5d1"><animate attributeName="opacity" values="1;.25;1" dur="1.9s" repeatCount="indefinite"/></circle>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#82d6c3" font-size="11" letter-spacing="1.2">
+<text x="748" y="184" text-anchor="middle">SIGNAL ACTIVE</text>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<circle cx="46" cy="49" r="4" fill="#76f3c8"><animate attributeName="opacity" values="1;.35;1" dur="2.2s" repeatCount="indefinite"/></circle>
+<text x="59" y="53" font-size="12" fill="#81decb" letter-spacing="2">ENGINEERING STUDENT</text>
+</g>
+<text x="43" y="106" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" fill="#f0f6f4" letter-spacing="-1.2">Kishan Kumar Ojha</text>
+<text x="45" y="140" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#a8c1c2">Building where hardware meets software.</text>
+<g transform="translate(45 168)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">
+<rect width="459" height="37" rx="6" fill="#0c1e24" stroke="#294844"/>
+<text x="13" y="23" fill="#71e7c8">~</text><text x="31" y="23" fill="#d6e9e7">Embedded systems  /  IoT  /  Software</text>
+<rect x="385" y="11" width="7" height="15" rx="1" fill="#71e7c8"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.3s" repeatCount="indefinite"/></rect>
+</g>
+</g></svg>
