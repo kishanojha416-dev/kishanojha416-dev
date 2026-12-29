@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="164" viewBox="0 0 900 164" role="img" aria-labelledby="title desc">
+<title id="title">My engineering workbench</title><desc id="desc">Three original animated illustrations of a microcontroller, printed circuit board, and a terminal.</desc>
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#a6dfdf" stroke-opacity=".06"/></pattern>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#182c32"/><stop offset="1" stop-color="#0b171f"/></linearGradient>
+<linearGradient id="pcb" x2="1" y2="1"><stop stop-color="#203c2e"/><stop offset="1" stop-color="#10241d"/></linearGradient>
+<linearGradient id="term" x2="1" y2="1"><stop stop-color="#252d49"/><stop offset="1" stop-color="#121a2d"/></linearGradient>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="1" y="1" width="290" height="162" rx="6" fill="url(#bg)" stroke="#3b6270"/>
+<rect x="305" y="1" width="290" height="162" rx="6" fill="url(#pcb)" stroke="#3c7056"/>
+<rect x="609" y="1" width="290" height="162" rx="6" fill="url(#term)" stroke="#535f91"/>
+<rect x="2" y="2" width="288" height="160" fill="url(#grid)"/><rect x="306" y="2" width="288" height="160" fill="url(#grid)"/><rect x="610" y="2" width="288" height="160" fill="url(#grid)"/>
+<g transform="translate(52 19)">
+<rect x="42" y="12" width="110" height="70" rx="6" fill="#124658" stroke="#71bdcb"/>
+<rect x="63" y="24" width="67" height="44" rx="4" fill="#122b34" stroke="#87d6d5"/>
+<path d="M72 35h49M72 45h35M72 55h26" stroke="#7cbfca" stroke-width="2"/>
+<g fill="#c6a461"><circle cx="49" cy="19" r="2"/><circle cx="49" cy="30" r="2"/><circle cx="49" cy="41" r="2"/><circle cx="49" cy="52" r="2"/><circle cx="49" cy="63" r="2"/><circle cx="49" cy="75" r="2"/><circle cx="145" cy="19" r="2"/><circle cx="145" cy="30" r="2"/><circle cx="145" cy="41" r="2"/><circle cx="145" cy="52" r="2"/><circle cx="145" cy="63" r="2"/><circle cx="145" cy="75" r="2"/></g>
+<path d="M42 41H22L7 25M152 52h20l15-15M42 63H23L8 78" stroke="#6cd5d8" stroke-width="2" fill="none"/>
+<circle cx="7" cy="25" r="4" fill="#72f6d7"><animate attributeName="opacity" values="1;.25;1" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="187" cy="37" r="4" fill="#72f6d7"/><circle cx="8" cy="78" r="4" fill="#72f6d7"/>
+</g>
+<g transform="translate(385 17)">
+<rect x="0" y="3" width="130" height="89" rx="5" fill="#164a34" stroke="#7cca8d"/>
+<rect x="47" y="30" width="37" height="35" rx="4" fill="#172a26" stroke="#e2c170"/>
+<g stroke="#d8b65f" stroke-width="1.8" fill="none"><path d="M47 35H26L10 19M47 45H19L9 55M47 55H30L12 72M84 35h19l16-16M84 45h34M84 55h19l16 17M53 65v13h-7M78 30V15h7"/></g>
+<g fill="#f3d779"><circle cx="10" cy="19" r="3"/><circle cx="9" cy="55" r="3"/><circle cx="12" cy="72" r="3"/><circle cx="119" cy="19" r="3"/><circle cx="118" cy="45" r="3"/><circle cx="119" cy="72" r="3"/><circle cx="46" cy="78" r="3"/><circle cx="85" cy="15" r="3"/></g>
+<path d="M84 45h34" stroke="#e8ff99" stroke-width="3" stroke-dasharray="7 35"><animate attributeName="stroke-dashoffset" values="0;-42" dur="1.5s" repeatCount="indefinite"/></path>
+</g>
+<g transform="translate(685 18)">
+<rect width="138" height="87" rx="6" fill="#121a2d" stroke="#8e9cda"/>
+<path d="M0 18H138" stroke="#515e8e"/><circle cx="9" cy="9" r="2.6" fill="#ff918e"/><circle cx="18" cy="9" r="2.6" fill="#ffcb78"/><circle cx="27" cy="9" r="2.6" fill="#86dea4"/>
+<text x="11" y="38" fill="#9ae7b1" font-family="monospace" font-size="12">$ build</text>
+<path d="M11 47h86m-86 10h41" stroke="#7986b7" stroke-width="2"/>
+<text x="11" y="74" fill="#b7d7ff" font-family="monospace" font-size="11">system ready</text><rect x="94" y="62" width="6" height="13" fill="#b7d7ff"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</g>
+<g fill="#f2f6fa" font-size="15" font-weight="700" text-anchor="middle"><text x="146" y="135">Embedded systems</text><text x="450" y="135">PCB design</text><text x="754" y="135">Software development</text></g>
+<g fill="#a9bec8" font-size="11" text-anchor="middle"><text x="146" y="151">MICROCONTROLLERS · IoT</text><text x="450" y="151">CIRCUITS · HARDWARE</text><text x="754" y="151">LINUX · DEVELOPMENT</text></g>
+</g></svg>
