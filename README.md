@@ -1,23 +1,33 @@
-## Hi there 👋
-# I'm Kishan Kumar Ojha
+<div align="center">
 
-**Student | Full Stack Developer in Progress | Learning Embedded Systems**
+![Kishan Kumar Ojha — Building where hardware meets software.](assets/profile-banner.svg)
 
-I'm a student passionate about building things that work. I'm learning full stack web development, Python, and exploring how software meets hardware through Arduino and embedded systems.
+**B.Tech student · Embedded systems enthusiast · Hackathon runner-up 🏆**
 
-## What I Know
-- **Web Development** — Frontend & Backend (my current focus)
-- **Python** — Core concepts and scripting
-- **Arduino & Embedded Systems** — Building IoT projects
-- **C Basics** — Understanding systems-level programming
+I build practical solutions with hardware, IoT and software.
 
-## What I'm Building
-I work on projects that combine web and hardware—because I find it interesting to create solutions across different domains rather than staying in one lane.
+[Portfolio](https://kishanportfolio.figma.site/) · [LinkedIn](https://www.linkedin.com/in/kishan-kumar-ojha-b8820538a/) · [Projects](https://github.com/kishanojha416-dev?tab=repositories)
 
-## Currently Learning
-- Advanced Python development
-- IoT applications
-- Deeper embedded systems concepts
+</div>
 
-## Let's Connect
-I'm open to collaborations, project ideas, or discussions about web dev, Python, or IoT. Check out my projects below to see what I'm working on.
+### My toolkit
+
+`C` `Python` `Arduino` `Linux` `Git` `Django`
+
+Currently exploring **PCB design, embedded systems and IoT**.
+
+### Featured project
+
+**[SENTRA](https://github.com/kishanojha416-dev/Sentra-Winner)** · 🥈 2nd place, AWS Archathon
+
+A connectivity-resilient campus emergency alert prototype with push notifications and SMS fallback.
+
+`Android` `Firebase` `FastAPI` `AWS`
+
+<details>
+<summary><b>Explore more projects</b></summary>
+
+- [Deep Secure](https://github.com/kishanojha416-dev/Deep-Secure-AI-Scam-Analyzer-) — AI-powered scam analyzer.
+- [Barber Queue App](https://github.com/kishanojha416-dev/Queneappforbarber) — digital queue management project.
+
+</details>
